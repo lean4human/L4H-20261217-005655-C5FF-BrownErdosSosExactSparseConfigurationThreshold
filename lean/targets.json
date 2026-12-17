@@ -9,5 +9,35 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-005655-C5FF-BrownErdosSosExactSparseConfigurationThreshold",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "7e1f24b55af394ae92c9b6a54308ccf09c384e5870ce9f41252dcad39d15a36e",
+      "source": {
+        "revision": "bbc330f000fc6787e5c59918e28f1db326603645",
+        "path": "README.md",
+        "sha256": "cba464d2cb3841321fc54abffc94008864f2cae21c8042cce606e17a2c5fa2d4",
+        "authors": [
+          "W. G. Brown",
+          "Paul Erdős",
+          "V. T. Sós"
+        ],
+        "locator": "Erdős Problems 1178, opening statement. Brown, Erdős and Sós, 1973, Section 1 for the forbidden family and Section 4 for the lower bound.",
+        "prior_credit": "Brown, Erdős and Sós proved the obstruction below the proposed threshold. Ruzsa and Szemerédi proved the six-vertex three-edge case. Erdős, Frankl and Rödl proved the three-edge case for all ranks."
+      },
+      "reading": {
+        "en": {
+          "statement": "Show that $(r-2)e+3$ is the least integer $d\\geq 0$ for which $\\operatorname{ex}_r(n,\\mathcal{F}_{r,d,e})=o(n^2)$ as $n\\to\\infty$. In particular, the little-o relation must hold at $d=(r-2)e+3$ and fail at every integer $0\\leq d<(r-2)e+3$.",
+          "title": "Brown–Erdős–Sós conjecture on the exact sparse configuration threshold",
+          "value": "The statement fixes the smallest vertex count at which forbidding a prescribed number of hyperedges forces a subquadratic extremal number."
+        },
+        "zh": {
+          "statement": "证明当 $n\\to\\infty$ 时使 $\\operatorname{ex}_r(n,\\mathcal{F}_{r,d,e})=o(n^2)$ 成立的最小整数 $d\\geq 0$ 为 $(r-2)e+3$。也就是说，这一小 $o$ 关系在 $d=(r-2)e+3$ 时成立，并且在每个整数 $0\\leq d<(r-2)e+3$ 时均不成立。",
+          "title": "关于稀疏超图构型精确门槛的 Brown–Erdős–Sós 猜想",
+          "value": "命题精确刻画禁止指定数量的超边集中出现时，使极值边数低于二次增长所需的最小顶点数。"
+        }
+      }
+    }
+  }
 }
